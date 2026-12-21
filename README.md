@@ -1,5 +1,9 @@
 # 大肥鱼之家（Web 端）
 
+<img width="1610" height="1280" alt="image" src="https://github.com/user-attachments/assets/e8ce3ea1-0b62-47d7-ba06-d1439e371049" />
+<img width="1440" height="860" alt="aa2ffc7c4cfddc953443a2327b95c326" src="https://github.com/user-attachments/assets/701e2f49-15ae-4661-b7be-4c2f7648c407" />
+
+
 基于官方开源项目 [`deepseek-ai/chat-demo`](https://github.com/deepseek-ai/chat-demo)（MIT）扩展的轻量级 AI 聊天网页应用。无需自建业务后端，浏览器直接连接 DeepSeek API 与你自己的云存储服务，并可与配套安卓客户端 [`dafeiyu-home-android`](https://github.com/nakanotoyuta15/dafeiyu-home-android) 100% 协议互通。
 
 ## 核心功能
@@ -60,6 +64,9 @@ pnpm dev
 - 本项目**不包含**任何预设的 API Key、个人云盘账号或签名密钥。
 - 所有聊天记录与附件默认存储在你本地浏览器 `IndexedDB` 中，仅在你主动启用云同步时加密或同步至你自行配置的存储后端。
 - 如果你使用坚果云等 WebDAV 免费版遇到频率限制，建议切换至 GitHub 私有仓库或 Cloudflare R2。
+
+<img width="1037" height="1516" alt="11524aef258f05896293febccd0f77ea" src="https://github.com/user-attachments/assets/36b405da-9311-46df-8aaf-8d371d6adc64" />
+
 
 ## 开源协议
 
