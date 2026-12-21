@@ -2,6 +2,7 @@
 
 <img width="1610" height="1280" alt="image" src="https://github.com/user-attachments/assets/e8ce3ea1-0b62-47d7-ba06-d1439e371049" />
 <img width="1440" height="860" alt="aa2ffc7c4cfddc953443a2327b95c326" src="https://github.com/user-attachments/assets/701e2f49-15ae-4661-b7be-4c2f7648c407" />
+<img width="1213" height="763" alt="image" src="https://github.com/user-attachments/assets/72c6d8de-c5fa-49fa-8ad8-d5bf9736d607" />
 
 
 基于官方开源项目 [`deepseek-ai/chat-demo`](https://github.com/deepseek-ai/chat-demo)（MIT）扩展的轻量级 AI 聊天网页应用。无需自建业务后端，浏览器直接连接 DeepSeek API 与你自己的云存储服务，并可与配套安卓客户端 [`dafeiyu-home-android`](https://github.com/nakanotoyuta15/dafeiyu-home-android) 100% 协议互通。
